@@ -12,6 +12,7 @@ runs:
     - uses: dtolnay/rust-toolchain@master
       with:
         toolchain: nightly-2026-08-25
+        components: llvm-tools
     - uses: Swatinem/rust-cache@v2
     # winit and gilrs on Linux, and a display for the window.
     - if: runner.os == 'Linux'
