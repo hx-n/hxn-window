@@ -2,11 +2,11 @@
   "inputs": [
     {
       "path": "Cargo.lock",
-      "sha256": "7c7d7b7155e751d7a27a0cb5c89df621ea63ce8d790c95eb031d9df14fb885ba"
+      "sha256": "251a8bdded92fd754555df2bede5189b503e460975c52ef1b910c8289589d23b"
     },
     {
       "path": "Cargo.toml",
-      "sha256": "a5af68b8ddfea568501d781f268ecf0d6c212ccf7398e51e0c51a98c36985362"
+      "sha256": "f74eadd523171779dba6eed84a971752d03904685a2557e8d72c850d97c5328a"
     }
   ],
   "packages": [
@@ -573,32 +573,32 @@
     },
     {
       "name": "hxn",
-      "version": "0.3.18",
+      "version": "0.3.19",
       "license": "Apache-2.0",
       "repository": "https://github.com/hx-n/hxn",
-      "source": "git+https://github.com/hx-n/hxn.git?tag=v0.3.18#a4e6b8d168e0068bfde42d4d3ea812bf58411256",
+      "source": "git+https://github.com/hx-n/hxn.git?tag=v0.3.19#9affa4b5a6fcf7b2f0e29407d877ab1532e24b34",
       "files": [
-        "licenses/hxn-0.3.18/LICENSE"
+        "licenses/hxn-0.3.19/LICENSE"
       ]
     },
     {
       "name": "hxn-abi",
-      "version": "0.3.18",
+      "version": "0.3.19",
       "license": "Apache-2.0",
       "repository": "https://github.com/hx-n/hxn",
-      "source": "git+https://github.com/hx-n/hxn.git?tag=v0.3.18#a4e6b8d168e0068bfde42d4d3ea812bf58411256",
+      "source": "git+https://github.com/hx-n/hxn.git?tag=v0.3.19#9affa4b5a6fcf7b2f0e29407d877ab1532e24b34",
       "files": [
-        "licenses/hxn-abi-0.3.18/LICENSE"
+        "licenses/hxn-abi-0.3.19/LICENSE"
       ]
     },
     {
       "name": "hxn-macros",
-      "version": "0.3.18",
+      "version": "0.3.19",
       "license": "Apache-2.0",
       "repository": "https://github.com/hx-n/hxn",
-      "source": "git+https://github.com/hx-n/hxn.git?tag=v0.3.18#a4e6b8d168e0068bfde42d4d3ea812bf58411256",
+      "source": "git+https://github.com/hx-n/hxn.git?tag=v0.3.19#9affa4b5a6fcf7b2f0e29407d877ab1532e24b34",
       "files": [
-        "licenses/hxn-macros-0.3.18/LICENSE"
+        "licenses/hxn-macros-0.3.19/LICENSE"
       ]
     },
     {

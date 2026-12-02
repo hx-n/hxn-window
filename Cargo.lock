@@ -442,8 +442,8 @@ checksum = "e17592d60ebacc7d5e169f4663c5f84f9161cc90328abcfe8456f41e4dfcb284"
 
 [[package]]
 name = "hxn"
-version = "0.3.18"
-source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.18#a4e6b8d168e0068bfde42d4d3ea812bf58411256"
+version = "0.3.19"
+source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.19#9affa4b5a6fcf7b2f0e29407d877ab1532e24b34"
 dependencies = [
  "hxn-abi",
  "hxn-macros",
@@ -451,13 +451,13 @@ dependencies = [
 
 [[package]]
 name = "hxn-abi"
-version = "0.3.18"
-source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.18#a4e6b8d168e0068bfde42d4d3ea812bf58411256"
+version = "0.3.19"
+source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.19#9affa4b5a6fcf7b2f0e29407d877ab1532e24b34"
 
 [[package]]
 name = "hxn-macros"
-version = "0.3.18"
-source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.18#a4e6b8d168e0068bfde42d4d3ea812bf58411256"
+version = "0.3.19"
+source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.19#9affa4b5a6fcf7b2f0e29407d877ab1532e24b34"
 
 [[package]]
 name = "hxn-window"
