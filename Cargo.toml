@@ -1,6 +1,6 @@
 [package]
 name = "hxn-window"
-version = "0.2.4"
+version = "0.2.5"
 edition = "2024"
 description = "Windowing and surfaces for Haxe: windows, input, monitors and native handles for rendering"
 repository = "https://github.com/hx-n/hxn-window"
@@ -16,7 +16,7 @@ name = "hxn_window"
 library = "xwindow"
 haxelib = "hxn-window"
 contributors = ["darmie", "rayzor"]
-releasenote = "Export android_main, which a NativeActivity calls, so hxn build makes an Android app with a window, for arm64 and x86-64. The app runs in its data directory, which holds the files of its APK. hxn_android_context gives other libraries the JavaVM and the activity. Needs hxn 0.3.11."
+releasenote = "Depends on hxn with no version, so haxelib takes a dev link to hxn or the installed hxn, and lists the hxn that generated it, 0.3.18, which hxn.Bind.lib compares with the hxn in use. Needs hxn 0.3.18."
 # The headless-window test `hxn check` and `hxn run` build.
 haxe = "examples/headless"
 
@@ -34,7 +34,7 @@ xwindow-backend = { git = "https://github.com/rayzor-blade/xwindow.git", rev = "
 xwindow-bindgen = { git = "https://github.com/rayzor-blade/xwindow.git", rev = "9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902" }
 
 [dependencies]
-hxn = { git = "https://github.com/hx-n/hxn.git", tag = "v0.3.11" }
+hxn = { git = "https://github.com/hx-n/hxn.git", tag = "v0.3.18" }
 xwindow-core = { git = "https://github.com/rayzor-blade/xwindow.git", rev = "9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902" }
 
 # Browser controller input uses the DOM agent and xwindow-core; this is the native hub.
