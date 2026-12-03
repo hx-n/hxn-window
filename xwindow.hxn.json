@@ -726,7 +726,7 @@
         },
         {
           "name": "inner_x",
-          "docs": "Where the window's content is, without its frame.",
+          "docs": "Where the window's content is, without its frame. On Android and iOS,\nthe content is the safe area: the screen less the system bars and the\ndisplay cutout.",
           "kind": "method",
           "params": [],
           "returns": "i32",

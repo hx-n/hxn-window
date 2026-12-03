@@ -138,7 +138,11 @@ class Window {
 	public function y():Int
 		return HxnXwindowNative.window_y(hxnRaw);
 
-	/** Where the window's content is, without its frame. **/
+	/**
+		Where the window's content is, without its frame. On Android and iOS,
+		the content is the safe area: the screen less the system bars and the
+		display cutout.
+	**/
 	public function innerX():Int
 		return HxnXwindowNative.window_inner_x(hxnRaw);
 

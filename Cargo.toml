@@ -30,21 +30,23 @@ files = ["third-party"]
 [build-dependencies]
 cc = "1"
 x_idl = { git = "https://github.com/rayzor-blade/x-idl.git", rev = "1055cfd7e4925ebc7028175051dafb67d0b9dbe1" }
-xwindow-backend = { git = "https://github.com/rayzor-blade/xwindow.git", rev = "9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902" }
-xwindow-bindgen = { git = "https://github.com/rayzor-blade/xwindow.git", rev = "9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902" }
+xwindow-backend = { git = "https://github.com/rayzor-blade/xwindow.git", rev = "a21c7b050b8c010514a4b7e3b64365253fa85bba" }
+xwindow-bindgen = { git = "https://github.com/rayzor-blade/xwindow.git", rev = "a21c7b050b8c010514a4b7e3b64365253fa85bba" }
 
 [dependencies]
 hxn = { git = "https://github.com/hx-n/hxn.git", tag = "v0.3.19" }
-xwindow-core = { git = "https://github.com/rayzor-blade/xwindow.git", rev = "9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902" }
+xwindow-core = { git = "https://github.com/rayzor-blade/xwindow.git", rev = "a21c7b050b8c010514a4b7e3b64365253fa85bba" }
 
 # Browser controller input uses the DOM agent and xwindow-core; this is the native hub.
 [target.'cfg(not(target_family = "wasm"))'.dependencies]
-xwindow-gamepad = { git = "https://github.com/rayzor-blade/xwindow.git", rev = "9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902" }
+xwindow-gamepad = { git = "https://github.com/rayzor-blade/xwindow.git", rev = "a21c7b050b8c010514a4b7e3b64365253fa85bba" }
 winit = "0.30"
 raw-window-handle = "0.6"
-xwindow-appicon = { git = "https://github.com/rayzor-blade/xwindow.git", rev = "9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902" }
-xwindow-clipboard = { git = "https://github.com/rayzor-blade/xwindow.git", rev = "9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902" }
+xwindow-appicon = { git = "https://github.com/rayzor-blade/xwindow.git", rev = "a21c7b050b8c010514a4b7e3b64365253fa85bba" }
+xwindow-clipboard = { git = "https://github.com/rayzor-blade/xwindow.git", rev = "a21c7b050b8c010514a4b7e3b64365253fa85bba" }
 
 # winit on Android needs the activity the host starts.
 [target.'cfg(target_os = "android")'.dependencies]
 winit = { version = "0.30", features = ["android-native-activity"] }
+# The window template reads the safe area and the refresh rate from the activity.
+jni = "0.21"

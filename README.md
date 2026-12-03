@@ -72,6 +72,12 @@ and runs the program's entry, `xwindow_main`. Ash defines that entry in each
 program that it builds for Android. Other libraries in the program get the JavaVM and
 the activity from the C function `hxn_android_context`.
 
+On Android and iOS, the window fills the screen. Its content, which `innerX`,
+`innerY`, `width` and `height` give, is the safe area: the screen less the system
+bars and the display cutout. On Android, the library reads the safe area and the
+display's refresh rate from the activity. When the window changes size, for
+example after the device rotates, the library reads them again.
+
 ## Classes
 
 All in the package `hxn.window`:
