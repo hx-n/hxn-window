@@ -1,12 +1,12 @@
 {
   "name": "hxn-window",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "description": "Windowing and surfaces for Haxe: windows, input, monitors and native handles for rendering",
   "url": "https://github.com/hx-n/hxn-window",
   "license": "Apache",
   "tags": ["window", "input", "haxe", "hashlink", "hxcpp", "cppia", "monitors", "gamepads", "native", "surface", "rendering", "cross", "wasm"],
   "contributors": ["darmie", "rayzor"],
-  "releasenote": "Depends on hxn with no version, so haxelib takes a dev link to hxn or the installed hxn, and lists the hxn that generated it, 0.3.19, which hxn.Bind.lib compares with the hxn in use. Needs hxn 0.3.19.",
+  "releasenote": "On Android, innerX, innerY, width and height give the safe area: the screen less the system bars and the display cutout. The library reads it, and the display's refresh rate, from the activity, and reads them again when the window changes size. Needs hxn 0.3.19.",
   "hxn": { "version": "0.3.19", "cli": {"command":["haxe","-lib","hxn","-cp","{root}/sources","--run","hxn.window.cli.Tool"],"files":["third-party"],"hooks":["before-build","before-check"],"namespace":"window","version":1} },
   "dependencies": { "hxn": "" }
 }

@@ -28,6 +28,7 @@ When redistributing binaries, retain the applicable notices and license texts.
 | calloop 0.13.0 | MIT | [LICENSE.txt](licenses/calloop-0.13.0/LICENSE.txt) |
 | calloop-wayland-source 0.3.0 | MIT | [LICENSE.txt](licenses/calloop-wayland-source-0.3.0/LICENSE.txt) |
 | cc 1.11.2 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/cc-1.11.2/LICENSE-APACHE), [LICENSE-MIT](licenses/cc-1.11.2/LICENSE-MIT) |
+| cesu8 1.1.0 | Apache-2.0/MIT | [COPYRIGHT-RUST.txt](licenses/cesu8-1.1.0/COPYRIGHT-RUST.txt) |
 | cfg-if 1.0.5 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/cfg-if-1.0.5/LICENSE-APACHE), [LICENSE-MIT](licenses/cfg-if-1.0.5/LICENSE-MIT) |
 | cfg_aliases 0.2.2 | MIT | [LICENSE](licenses/cfg_aliases-0.2.2/LICENSE) |
 | clipboard-win 5.4.3 | BSL-1.0 | [LICENSE](licenses/clipboard-win-5.4.3/LICENSE) |
@@ -61,13 +62,13 @@ When redistributing binaries, retain the applicable notices and license texts.
 | gilrs-core 0.6.8 | Apache-2.0/MIT | [LICENSE-APACHE](licenses/gilrs-core-0.6.8/LICENSE-APACHE) |
 | hashbrown 0.17.1 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/hashbrown-0.17.1/LICENSE-APACHE), [LICENSE-MIT](licenses/hashbrown-0.17.1/LICENSE-MIT) |
 | hermit-abi 0.5.3 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/hermit-abi-0.5.3/LICENSE-APACHE), [LICENSE-MIT](licenses/hermit-abi-0.5.3/LICENSE-MIT) |
-| hl_abi 0.1.0 | MIT | [LICENSE-MIT](licenses/hl_abi-0.1.0/LICENSE-MIT), [UPSTREAM-MANIFEST.txt](licenses/hl_abi-0.1.0/UPSTREAM-MANIFEST.txt) |
 | hxn 0.3.19 | Apache-2.0 | [LICENSE](licenses/hxn-0.3.19/LICENSE) |
 | hxn-abi 0.3.19 | Apache-2.0 | [LICENSE](licenses/hxn-abi-0.3.19/LICENSE) |
 | hxn-macros 0.3.19 | Apache-2.0 | [LICENSE](licenses/hxn-macros-0.3.19/LICENSE) |
 | indexmap 2.14.2 | Apache-2.0 OR MIT | [LICENSE-APACHE](licenses/indexmap-2.14.2/LICENSE-APACHE), [LICENSE-MIT](licenses/indexmap-2.14.2/LICENSE-MIT) |
 | inotify 0.11.5 | ISC | [LICENSE](licenses/inotify-0.11.5/LICENSE) |
 | inotify-sys 0.1.8 | ISC | [LICENSE](licenses/inotify-sys-0.1.8/LICENSE) |
+| jni 0.21.1 | MIT/Apache-2.0 | [LICENSE-APACHE](licenses/jni-0.21.1/LICENSE-APACHE), [LICENSE-MIT](licenses/jni-0.21.1/LICENSE-MIT) |
 | jni 0.22.4 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/jni-0.22.4/LICENSE-APACHE), [LICENSE-MIT](licenses/jni-0.22.4/LICENSE-MIT) |
 | jni-macros 0.22.4 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/jni-macros-0.22.4/LICENSE-APACHE), [LICENSE-MIT](licenses/jni-macros-0.22.4/LICENSE-MIT) |
 | jni-sys 0.3.1 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/jni-sys-0.3.1/LICENSE-APACHE), [LICENSE-MIT](licenses/jni-sys-0.3.1/LICENSE-MIT) |
@@ -199,18 +200,27 @@ When redistributing binaries, retain the applicable notices and license texts.
 | windows-numerics 0.3.1 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows-numerics-0.3.1/license-apache-2.0), [license-mit](licenses/windows-numerics-0.3.1/license-mit) |
 | windows-result 0.4.1 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows-result-0.4.1/license-apache-2.0), [license-mit](licenses/windows-result-0.4.1/license-mit) |
 | windows-strings 0.5.1 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows-strings-0.5.1/license-apache-2.0), [license-mit](licenses/windows-strings-0.5.1/license-mit) |
+| windows-sys 0.45.0 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows-sys-0.45.0/license-apache-2.0), [license-mit](licenses/windows-sys-0.45.0/license-mit) |
 | windows-sys 0.52.0 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows-sys-0.52.0/license-apache-2.0), [license-mit](licenses/windows-sys-0.52.0/license-mit) |
 | windows-sys 0.59.0 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows-sys-0.59.0/license-apache-2.0), [license-mit](licenses/windows-sys-0.59.0/license-mit) |
 | windows-sys 0.61.2 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows-sys-0.61.2/license-apache-2.0), [license-mit](licenses/windows-sys-0.61.2/license-mit) |
+| windows-targets 0.42.2 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows-targets-0.42.2/license-apache-2.0), [license-mit](licenses/windows-targets-0.42.2/license-mit) |
 | windows-targets 0.52.6 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows-targets-0.52.6/license-apache-2.0), [license-mit](licenses/windows-targets-0.52.6/license-mit) |
 | windows-threading 0.2.1 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows-threading-0.2.1/license-apache-2.0), [license-mit](licenses/windows-threading-0.2.1/license-mit) |
+| windows_aarch64_gnullvm 0.42.2 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows_aarch64_gnullvm-0.42.2/license-apache-2.0), [license-mit](licenses/windows_aarch64_gnullvm-0.42.2/license-mit) |
 | windows_aarch64_gnullvm 0.52.6 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows_aarch64_gnullvm-0.52.6/license-apache-2.0), [license-mit](licenses/windows_aarch64_gnullvm-0.52.6/license-mit) |
+| windows_aarch64_msvc 0.42.2 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows_aarch64_msvc-0.42.2/license-apache-2.0), [license-mit](licenses/windows_aarch64_msvc-0.42.2/license-mit) |
 | windows_aarch64_msvc 0.52.6 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows_aarch64_msvc-0.52.6/license-apache-2.0), [license-mit](licenses/windows_aarch64_msvc-0.52.6/license-mit) |
+| windows_i686_gnu 0.42.2 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows_i686_gnu-0.42.2/license-apache-2.0), [license-mit](licenses/windows_i686_gnu-0.42.2/license-mit) |
 | windows_i686_gnu 0.52.6 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows_i686_gnu-0.52.6/license-apache-2.0), [license-mit](licenses/windows_i686_gnu-0.52.6/license-mit) |
 | windows_i686_gnullvm 0.52.6 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows_i686_gnullvm-0.52.6/license-apache-2.0), [license-mit](licenses/windows_i686_gnullvm-0.52.6/license-mit) |
+| windows_i686_msvc 0.42.2 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows_i686_msvc-0.42.2/license-apache-2.0), [license-mit](licenses/windows_i686_msvc-0.42.2/license-mit) |
 | windows_i686_msvc 0.52.6 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows_i686_msvc-0.52.6/license-apache-2.0), [license-mit](licenses/windows_i686_msvc-0.52.6/license-mit) |
+| windows_x86_64_gnu 0.42.2 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows_x86_64_gnu-0.42.2/license-apache-2.0), [license-mit](licenses/windows_x86_64_gnu-0.42.2/license-mit) |
 | windows_x86_64_gnu 0.52.6 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows_x86_64_gnu-0.52.6/license-apache-2.0), [license-mit](licenses/windows_x86_64_gnu-0.52.6/license-mit) |
+| windows_x86_64_gnullvm 0.42.2 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows_x86_64_gnullvm-0.42.2/license-apache-2.0), [license-mit](licenses/windows_x86_64_gnullvm-0.42.2/license-mit) |
 | windows_x86_64_gnullvm 0.52.6 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows_x86_64_gnullvm-0.52.6/license-apache-2.0), [license-mit](licenses/windows_x86_64_gnullvm-0.52.6/license-mit) |
+| windows_x86_64_msvc 0.42.2 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows_x86_64_msvc-0.42.2/license-apache-2.0), [license-mit](licenses/windows_x86_64_msvc-0.42.2/license-mit) |
 | windows_x86_64_msvc 0.52.6 | MIT OR Apache-2.0 | [license-apache-2.0](licenses/windows_x86_64_msvc-0.52.6/license-apache-2.0), [license-mit](licenses/windows_x86_64_msvc-0.52.6/license-mit) |
 | winit 0.30.13 | Apache-2.0 | [LICENSE](licenses/winit-0.30.13/LICENSE) |
 | winnow 1.0.5 | MIT | [LICENSE-MIT](licenses/winnow-1.0.5/LICENSE-MIT) |

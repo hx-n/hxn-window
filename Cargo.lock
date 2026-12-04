@@ -467,7 +467,7 @@ source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.19#9affa4b5a6fcf7b2f0e294
 
 [[package]]
 name = "hxn-window"
-version = "0.2.5"
+version = "0.2.6"
 dependencies = [
  "cc",
  "hxn",

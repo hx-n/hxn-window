@@ -2,11 +2,11 @@
   "inputs": [
     {
       "path": "Cargo.lock",
-      "sha256": "251a8bdded92fd754555df2bede5189b503e460975c52ef1b910c8289589d23b"
+      "sha256": "df6fd067268f60f05242ba1d98e216efb042290337918c4d599eb3ae19930743"
     },
     {
       "path": "Cargo.toml",
-      "sha256": "f74eadd523171779dba6eed84a971752d03904685a2557e8d72c850d97c5328a"
+      "sha256": "c56a242710e6699e6cc15e9b7a7fd89b86c523698a09ba15e1e674d6386a396e"
     }
   ],
   "packages": [
@@ -201,6 +201,16 @@
       "files": [
         "licenses/cc-1.11.2/LICENSE-APACHE",
         "licenses/cc-1.11.2/LICENSE-MIT"
+      ]
+    },
+    {
+      "name": "cesu8",
+      "version": "1.1.0",
+      "license": "Apache-2.0/MIT",
+      "repository": "https://github.com/emk/cesu8-rs",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "licenses/cesu8-1.1.0/COPYRIGHT-RUST.txt"
       ]
     },
     {
@@ -561,17 +571,6 @@
       ]
     },
     {
-      "name": "hl_abi",
-      "version": "0.1.0",
-      "license": "MIT",
-      "repository": null,
-      "source": "git+https://github.com/rayzor-blade/hl_abi#f38e06df4c7f7d7e79348df345c71ea70770a82d",
-      "files": [
-        "licenses/hl_abi-0.1.0/LICENSE-MIT",
-        "licenses/hl_abi-0.1.0/UPSTREAM-MANIFEST.txt"
-      ]
-    },
-    {
       "name": "hxn",
       "version": "0.3.19",
       "license": "Apache-2.0",
@@ -630,6 +629,17 @@
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "files": [
         "licenses/inotify-sys-0.1.8/LICENSE"
+      ]
+    },
+    {
+      "name": "jni",
+      "version": "0.21.1",
+      "license": "MIT/Apache-2.0",
+      "repository": "https://github.com/jni-rs/jni-rs",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "licenses/jni-0.21.1/LICENSE-APACHE",
+        "licenses/jni-0.21.1/LICENSE-MIT"
       ]
     },
     {
@@ -2043,6 +2053,17 @@
     },
     {
       "name": "windows-sys",
+      "version": "0.45.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "licenses/windows-sys-0.45.0/license-apache-2.0",
+        "licenses/windows-sys-0.45.0/license-mit"
+      ]
+    },
+    {
+      "name": "windows-sys",
       "version": "0.52.0",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/microsoft/windows-rs",
@@ -2076,6 +2097,17 @@
     },
     {
       "name": "windows-targets",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "licenses/windows-targets-0.42.2/license-apache-2.0",
+        "licenses/windows-targets-0.42.2/license-mit"
+      ]
+    },
+    {
+      "name": "windows-targets",
       "version": "0.52.6",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/microsoft/windows-rs",
@@ -2098,6 +2130,17 @@
     },
     {
       "name": "windows_aarch64_gnullvm",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "licenses/windows_aarch64_gnullvm-0.42.2/license-apache-2.0",
+        "licenses/windows_aarch64_gnullvm-0.42.2/license-mit"
+      ]
+    },
+    {
+      "name": "windows_aarch64_gnullvm",
       "version": "0.52.6",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/microsoft/windows-rs",
@@ -2109,6 +2152,17 @@
     },
     {
       "name": "windows_aarch64_msvc",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "licenses/windows_aarch64_msvc-0.42.2/license-apache-2.0",
+        "licenses/windows_aarch64_msvc-0.42.2/license-mit"
+      ]
+    },
+    {
+      "name": "windows_aarch64_msvc",
       "version": "0.52.6",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/microsoft/windows-rs",
@@ -2116,6 +2170,17 @@
       "files": [
         "licenses/windows_aarch64_msvc-0.52.6/license-apache-2.0",
         "licenses/windows_aarch64_msvc-0.52.6/license-mit"
+      ]
+    },
+    {
+      "name": "windows_i686_gnu",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "licenses/windows_i686_gnu-0.42.2/license-apache-2.0",
+        "licenses/windows_i686_gnu-0.42.2/license-mit"
       ]
     },
     {
@@ -2142,6 +2207,17 @@
     },
     {
       "name": "windows_i686_msvc",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "licenses/windows_i686_msvc-0.42.2/license-apache-2.0",
+        "licenses/windows_i686_msvc-0.42.2/license-mit"
+      ]
+    },
+    {
+      "name": "windows_i686_msvc",
       "version": "0.52.6",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/microsoft/windows-rs",
@@ -2149,6 +2225,17 @@
       "files": [
         "licenses/windows_i686_msvc-0.52.6/license-apache-2.0",
         "licenses/windows_i686_msvc-0.52.6/license-mit"
+      ]
+    },
+    {
+      "name": "windows_x86_64_gnu",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "licenses/windows_x86_64_gnu-0.42.2/license-apache-2.0",
+        "licenses/windows_x86_64_gnu-0.42.2/license-mit"
       ]
     },
     {
@@ -2164,6 +2251,17 @@
     },
     {
       "name": "windows_x86_64_gnullvm",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "licenses/windows_x86_64_gnullvm-0.42.2/license-apache-2.0",
+        "licenses/windows_x86_64_gnullvm-0.42.2/license-mit"
+      ]
+    },
+    {
+      "name": "windows_x86_64_gnullvm",
       "version": "0.52.6",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/microsoft/windows-rs",
@@ -2171,6 +2269,17 @@
       "files": [
         "licenses/windows_x86_64_gnullvm-0.52.6/license-apache-2.0",
         "licenses/windows_x86_64_gnullvm-0.52.6/license-mit"
+      ]
+    },
+    {
+      "name": "windows_x86_64_msvc",
+      "version": "0.42.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "files": [
+        "licenses/windows_x86_64_msvc-0.42.2/license-apache-2.0",
+        "licenses/windows_x86_64_msvc-0.42.2/license-mit"
       ]
     },
     {
@@ -2295,7 +2404,7 @@
       "version": "0.1.0",
       "license": "MIT",
       "repository": "https://github.com/rayzor-blade/xwindow",
-      "source": "git+https://github.com/rayzor-blade/xwindow.git?rev=9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902#9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902",
+      "source": "git+https://github.com/rayzor-blade/xwindow.git?rev=a21c7b050b8c010514a4b7e3b64365253fa85bba#a21c7b050b8c010514a4b7e3b64365253fa85bba",
       "files": [
         "licenses/xwindow-appicon-0.1.0/LICENSE"
       ]
@@ -2305,7 +2414,7 @@
       "version": "0.1.0",
       "license": "MIT",
       "repository": "https://github.com/rayzor-blade/xwindow",
-      "source": "git+https://github.com/rayzor-blade/xwindow.git?rev=9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902#9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902",
+      "source": "git+https://github.com/rayzor-blade/xwindow.git?rev=a21c7b050b8c010514a4b7e3b64365253fa85bba#a21c7b050b8c010514a4b7e3b64365253fa85bba",
       "files": [
         "licenses/xwindow-backend-0.1.0/LICENSE"
       ]
@@ -2315,7 +2424,7 @@
       "version": "0.1.0",
       "license": "MIT",
       "repository": "https://github.com/rayzor-blade/xwindow",
-      "source": "git+https://github.com/rayzor-blade/xwindow.git?rev=9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902#9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902",
+      "source": "git+https://github.com/rayzor-blade/xwindow.git?rev=a21c7b050b8c010514a4b7e3b64365253fa85bba#a21c7b050b8c010514a4b7e3b64365253fa85bba",
       "files": [
         "licenses/xwindow-bindgen-0.1.0/LICENSE"
       ]
@@ -2325,7 +2434,7 @@
       "version": "0.1.0",
       "license": "MIT",
       "repository": "https://github.com/rayzor-blade/xwindow",
-      "source": "git+https://github.com/rayzor-blade/xwindow.git?rev=9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902#9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902",
+      "source": "git+https://github.com/rayzor-blade/xwindow.git?rev=a21c7b050b8c010514a4b7e3b64365253fa85bba#a21c7b050b8c010514a4b7e3b64365253fa85bba",
       "files": [
         "licenses/xwindow-clipboard-0.1.0/LICENSE"
       ]
@@ -2335,7 +2444,7 @@
       "version": "0.1.0",
       "license": "MIT",
       "repository": "https://github.com/rayzor-blade/xwindow",
-      "source": "git+https://github.com/rayzor-blade/xwindow.git?rev=9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902#9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902",
+      "source": "git+https://github.com/rayzor-blade/xwindow.git?rev=a21c7b050b8c010514a4b7e3b64365253fa85bba#a21c7b050b8c010514a4b7e3b64365253fa85bba",
       "files": [
         "licenses/xwindow-core-0.1.0/LICENSE"
       ]
@@ -2345,7 +2454,7 @@
       "version": "0.1.0",
       "license": "MIT",
       "repository": "https://github.com/rayzor-blade/xwindow",
-      "source": "git+https://github.com/rayzor-blade/xwindow.git?rev=9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902#9b8b53259ba94b33c2e5bdefdf3a06abbd2dc902",
+      "source": "git+https://github.com/rayzor-blade/xwindow.git?rev=a21c7b050b8c010514a4b7e3b64365253fa85bba#a21c7b050b8c010514a4b7e3b64365253fa85bba",
       "files": [
         "licenses/xwindow-gamepad-0.1.0/LICENSE"
       ]
